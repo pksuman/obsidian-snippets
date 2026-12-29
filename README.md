@@ -9,11 +9,12 @@ directory junction pointing here, so a snippet edited in any vault lands in this
 |---|---|
 | `adjust-line-limit.css` | Wraps text at 900px (`--file-line-width`), draws a dashed guide line at that width, and aligns the text column to the left. Needs Settings → Editor → Readable line length on. |
 | `bookmark-highlight.css` | Adds a ⭐ before chosen files in the File Explorer (edit the paths in the file). |
+| `dim-frontmatter.css` | Fades the properties / frontmatter block (opacity in `--frontmatter-dim-opacity`); full opacity on hover or while editing it. |
 | `heading-color.css` | Coloured headings in the dark theme. |
-| `line-length-ruler.css` | Draws a guide line at 100 characters in the editor without wrapping text. |
 | `source-mode-plain-headings.css` | In Source mode, shows headings at the same size as body text. |
 | `task-status.css` | Custom task statuses: `[/]` partial, `[>]` carried forward, `[-]` dropped. |
 | `underline-links.css` | Underlines internal links. |
+| `unresolved-links.css` | Shows links to notes that don't exist yet in red with a dashed underline (colour in `--unresolved-link-color`). |
 
 ## Use in a vault (Windows)
 

@@ -1,0 +1,27 @@
+/* Fade the properties / frontmatter block so the note body stands out.
+   Full opacity comes back while you hover over it or edit it. */
+body {
+	--frontmatter-dim-opacity: 0.45; /* 0 = invisible, 1 = normal */
+}
+
+/* Properties block (Reading view and Live Preview) */
+.metadata-container,
+.markdown-preview-view .frontmatter-container {
+	opacity: var(--frontmatter-dim-opacity);
+	transition: opacity 150ms ease-in-out;
+}
+.metadata-container:hover,
+.metadata-container:focus-within,
+.markdown-preview-view .frontmatter-container:hover {
+	opacity: 1;
+}
+
+/* Raw YAML frontmatter lines (Source mode) */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-frontmatter {
+	opacity: var(--frontmatter-dim-opacity);
+	transition: opacity 150ms ease-in-out;
+}
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-frontmatter.cm-active,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-frontmatter:hover {
+	opacity: 1;
+}
