@@ -1,0 +1,19 @@
+/* Visual line-length guide — does NOT wrap or restrict text */
+.markdown-source-view.mod-cm6 .cm-content {
+    position: relative;
+}
+
+.markdown-source-view.mod-cm6 .cm-content::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+
+    /* Change 100 to your preferred line length */
+    left: 100ch;
+
+    border-left: 2px solid var(--background-modifier-border);
+    opacity: 0.6;
+
+    pointer-events: none;
+}

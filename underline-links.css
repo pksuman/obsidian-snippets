@@ -1,0 +1,5 @@
+/* Underline internal file links */
+.markdown-preview-view a.internal-link,
+.cm-hmd-internal-link {
+  text-decoration: underline;
+}

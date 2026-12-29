@@ -1,0 +1,20 @@
+body {
+	--file-line-width: 900px;
+	/* Colour of the vertical wrap guide (change or set to transparent to hide) */
+	--wrap-guide-color: var(--background-modifier-border-hover);
+}
+
+/* Vertical guide line at the wrap width, in the editor
+   (Source mode and Live Preview). Needs "Readable line length" on. */
+.markdown-source-view.mod-cm6.is-readable-line-width .cm-sizer {
+	border-right: 1px dashed var(--wrap-guide-color);
+	min-height: 100%;
+}
+
+/* Align the text column to the left instead of centring it,
+   so spare width goes to the right side. */
+.markdown-source-view.mod-cm6.is-readable-line-width .cm-sizer,
+.markdown-preview-view.is-readable-line-width .markdown-preview-sizer {
+	margin-left: 0 !important;
+	margin-right: auto !important;
+}

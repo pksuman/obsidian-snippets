@@ -1,0 +1,54 @@
+/* === Custom task statuses: [/] partial, [>] carried forward, [-] dropped === */
+
+/* Text: undo the default "done" strike-through/colour for non-done statuses */
+[data-task="/"] {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-normal);
+}
+[data-task=">"] {
+  --checklist-done-decoration: none;
+  --checklist-done-color: var(--text-muted);
+}
+[data-task="-"] {
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: var(--text-faint);
+}
+
+/* Checkbox: replace the tick with a status-specific mark */
+input.task-list-item-checkbox[data-task="/"]:checked,
+input.task-list-item-checkbox[data-task=">"]:checked,
+input.task-list-item-checkbox[data-task="-"]:checked {
+  background-color: transparent;
+  border-color: var(--checkbox-border-color);
+}
+input.task-list-item-checkbox[data-task="/"]:checked {
+  background: linear-gradient(135deg, var(--interactive-accent) 50%, transparent 50%);
+  border-color: var(--interactive-accent);
+}
+input.task-list-item-checkbox[data-task="/"]:checked::after {
+  display: none;
+}
+input.task-list-item-checkbox[data-task=">"]:checked::after,
+input.task-list-item-checkbox[data-task="-"]:checked::after {
+  -webkit-mask-image: none;
+  mask-image: none;
+  background-color: transparent;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text-muted);
+}
+input.task-list-item-checkbox[data-task=">"]:checked::after {
+  content: "\2192"; /* → */
+  color: var(--color-blue, #5aa3ff);
+}
+input.task-list-item-checkbox[data-task="-"]:checked::after {
+  content: "\2013"; /* – */
+}

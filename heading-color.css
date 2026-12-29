@@ -1,0 +1,43 @@
+/* === Dark theme boost: brighter colors + subtle glow === */
+.theme-dark .markdown-preview-view h1,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-1 {
+  color: #34d399; /* bright green */
+  text-shadow: 0 0 0.6px rgba(255, 86, 120, 0.6), 0 0 12px rgba(255, 86, 120, 0.15);
+  font-weight: 700;
+}
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-2 {
+  color: #5aa3ff; /* vivid blue */
+  text-shadow: 0 0 0.6px rgba(90, 163, 255, 0.6), 0 0 12px rgba(90, 163, 255, 0.15);
+  font-weight: 700;
+}
+.theme-dark .markdown-preview-view h3,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-3 {
+  color: #b892ff; /* bright violet */  
+  text-shadow: 0 0 0.6px rgba(52, 211, 153, 0.6), 0 0 12px rgba(52, 211, 153, 0.15);
+  font-weight: 700;
+}
+.theme-dark .markdown-preview-view h4,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-4 {
+  color: #ff5678; /* vivid rose */
+  text-shadow: 0 0 0.6px rgba(245, 176, 74, 0.6), 0 0 12px rgba(245, 176, 74, 0.15);
+  font-weight: 700;
+}
+.theme-dark .markdown-preview-view h5,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-5 {
+  color: #f5b04a; /* warm amber */
+  text-shadow: 0 0 0.6px rgba(184, 146, 255, 0.6), 0 0 12px rgba(184, 146, 255, 0.15);
+  font-weight: 700;
+}
+.theme-dark .markdown-preview-view h6,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-6 {
+  color: #d1d5db; /* light gray for low hierarchy */
+  text-shadow: 0 0 0.6px rgba(209, 213, 219, 0.6), 0 0 12px rgba(209, 213, 219, 0.12);
+  font-weight: 600;
+}
+
+/* Optional: Slight size bump in dark for readability (tweak or remove) */
+.theme-dark .markdown-preview-view h1,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-1 { letter-spacing: -0.01em; }
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-2 { letter-spacing: -0.005em; }

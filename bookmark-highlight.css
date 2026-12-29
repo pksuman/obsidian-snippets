@@ -1,0 +1,16 @@
+/* ⭐ Add a star before specific files in File Explorer using their path or name */
+.nav-file .nav-file-title[data-path$="My Important Note.md"]::before,
+.nav-file .nav-file-title[data-path$="Projects/Plan.md"]::before,
+.nav-file .nav-file-title[data-path$="Daily/2026-02-11.md"]::before {
+  content: "⭐ ";
+  font-size: 14px;
+  margin-right: 2px;
+}
+
+/* Optional: color + weight */
+.nav-file .nav-file-title[data-path$="My Important Note.md"],
+.nav-file .nav-file-title[data-path$="Projects/Plan.md"],
+.nav-file .nav-file-title[data-path$="Daily/2026-02-11.md"] {
+  color: #e0a800 !important;
+  font-weight: 600;
+}
