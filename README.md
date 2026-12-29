@@ -11,6 +11,7 @@ directory junction pointing here, so a snippet edited in any vault lands in this
 | `bookmark-highlight.css` | Adds a ⭐ before chosen files in the File Explorer (edit the paths in the file). |
 | `dim-frontmatter.css` | Fades the properties / frontmatter block (opacity in `--frontmatter-dim-opacity`); full opacity on hover or while editing it. |
 | `heading-color.css` | Coloured headings in the dark theme. |
+| `heading-size.css` | Smaller headings in Live Preview and Reading view (sizes in `--h1-size` … `--h6-size`). |
 | `source-mode-plain-headings.css` | In Source mode, shows headings at the same size as body text. |
 | `task-status.css` | Custom task statuses: `[/]` partial, `[>]` carried forward, `[-]` dropped. |
 | `underline-links.css` | Underlines internal links. |
